@@ -18,7 +18,7 @@ To preview locally, open `index.html` in a browser, or run `npx serve .`.
 
 ## Adding photos
 
-Five portfolio slots are still placeholders. In `index.html`, replace each placeholder `<div>` in the grid with:
+One portfolio slot is still a placeholder. In `index.html`, replace the placeholder `<div>` in the grid with:
 
 ```html
 <img src="images/your-photo.jpg" alt="Describe the photo" style="display:block;width:100%;aspect-ratio:4 / 5;object-fit:cover">
